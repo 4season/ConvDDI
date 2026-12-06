@@ -22,7 +22,9 @@
 
 ## 4. 결과
 
-![학습에 사용한 약품 이미지 예시](output/report_assets/sample_training_images.png)
+![학습·검증 손실과 정확도 곡선](output/loss_curve.png)
+
+<img src="output/report_assets/chart_contraindication_network.png" width="460" alt="데이터셋에서 찾아낸 병용금기 조합"/>
 
 - 약 100종을 구분하는 CNN과, 분류부터 병용금기 경고까지 이어지는 파이프라인을 완성했습니다.
 - 데이터셋 안에서 실제로 함께 먹으면 위험한 조합을 찾아냈습니다 (예: rasagiline과 tramadol, 세로토닌 증후군 위험).
@@ -47,3 +49,11 @@ python src/main.py predict --images drug1.png drug2.png   # 분류 + 병용금�
 </details>
 
 📄 [docs/](docs/) (계획서, 기술 가이드, 최종 보고서, 발표 자료) · 도구: Python, PyTorch
+
+## 참고문헌
+
+- Ioffe, S., & Szegedy, C. (2015). Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift. *ICML*.
+- Srivastava, N. et al. (2014). Dropout: A Simple Way to Prevent Neural Networks from Overfitting. *JMLR*.
+- Kingma, D. P., & Ba, J. (2015). Adam: A Method for Stochastic Optimization. *ICLR*.
+- He, K. et al. (2016). Deep Residual Learning for Image Recognition. *CVPR*.
+- Lin, T.-Y. et al. (2017). Focal Loss for Dense Object Detection. *ICCV*.
