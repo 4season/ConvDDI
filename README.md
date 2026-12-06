@@ -1,4 +1,6 @@
-# 💊 ConvDDI: 이 약, 같이 먹어도 될까?
+# 💊 ConvDDI
+
+**Conv**olutional Neural Network for **D**rug–**D**rug **I**nteraction Detection (CNN 기반 약물 병용금기 탐지)
 
 > 약 이미지를 보고 **어떤 약인지 알아낸 뒤, 함께 먹으면 안 되는 조합(병용금기)인지 알려 주는** 딥러닝(CNN) 프로젝트입니다.
 
